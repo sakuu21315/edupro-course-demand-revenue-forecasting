@@ -1,0 +1,721 @@
+CourseID,CourseName,CourseCategory,CourseType,CourseLevel,Month,TransactionCount,CourseRevenue
+CR00001,Python Basics,Programming,Paid,Beginner,2025-01,18,8501.039999999999
+CR00001,Python Basics,Programming,Paid,Beginner,2025-02,11,5195.08
+CR00001,Python Basics,Programming,Paid,Beginner,2025-03,8,3778.24
+CR00001,Python Basics,Programming,Paid,Beginner,2025-04,14,6611.92
+CR00001,Python Basics,Programming,Paid,Beginner,2025-05,17,8028.759999999999
+CR00001,Python Basics,Programming,Paid,Beginner,2025-06,11,5195.08
+CR00001,Python Basics,Programming,Paid,Beginner,2025-07,12,5667.36
+CR00001,Python Basics,Programming,Paid,Beginner,2025-08,12,5667.36
+CR00001,Python Basics,Programming,Paid,Beginner,2025-09,23,10862.439999999999
+CR00001,Python Basics,Programming,Paid,Beginner,2025-10,13,6139.639999999999
+CR00001,Python Basics,Programming,Paid,Beginner,2025-11,13,6139.639999999999
+CR00001,Python Basics,Programming,Paid,Beginner,2025-12,12,5667.36
+CR00002,Java Programming,Programming,Free,Intermediate,2025-01,11,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-02,10,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-03,15,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-04,20,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-05,17,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-06,12,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-07,9,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-08,17,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-09,5,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-10,9,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-11,11,0.0
+CR00002,Java Programming,Programming,Free,Intermediate,2025-12,13,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-01,12,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-02,10,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-03,10,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-04,14,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-05,13,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-06,16,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-07,17,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-08,16,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-09,14,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-10,15,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-11,23,0.0
+CR00003,C++ for Beginners,Programming,Free,Beginner,2025-12,13,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-01,20,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-02,12,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-03,10,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-04,7,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-05,11,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-06,11,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-07,21,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-08,9,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-09,15,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-10,13,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-11,15,0.0
+CR00004,Advanced Python,Programming,Free,Beginner,2025-12,10,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-01,11,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-02,15,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-03,20,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-04,10,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-05,18,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-06,16,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-07,14,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-08,11,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-09,14,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-10,13,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-11,11,0.0
+CR00005,Full Stack Development,Programming,Free,Beginner,2025-12,13,0.0
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-01,11,3040.07
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-02,14,3869.1800000000003
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-03,16,4421.92
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-04,13,3592.81
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-05,17,4698.29
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-06,13,3592.81
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-07,8,2210.96
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-08,15,4145.55
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-09,10,2763.7
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-10,13,3592.81
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-11,14,3869.1800000000003
+CR00006,Graphic Design Basics,Design,Paid,Advanced,2025-12,12,3316.44
+CR00007,UI/UX Design,Design,Free,Advanced,2025-01,10,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-02,6,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-03,11,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-04,20,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-05,11,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-06,20,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-07,18,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-08,13,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-09,20,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-10,18,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-11,12,0.0
+CR00007,UI/UX Design,Design,Free,Advanced,2025-12,19,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-01,6,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-02,14,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-03,12,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-04,13,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-05,15,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-06,13,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-07,17,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-08,12,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-09,12,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-10,13,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-11,17,0.0
+CR00008,Photoshop Mastery,Design,Free,Advanced,2025-12,14,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-01,10,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-02,18,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-03,12,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-04,10,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-05,11,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-06,17,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-07,17,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-08,15,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-09,11,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-10,12,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-11,6,0.0
+CR00009,Web Design Fundamentals,Design,Free,Beginner,2025-12,16,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-01,12,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-02,9,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-03,13,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-04,20,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-05,14,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-06,19,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-07,17,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-08,9,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-09,17,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-10,10,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-11,23,0.0
+CR00010,3D Modeling,Design,Free,Advanced,2025-12,17,0.0
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-01,14,4564.28
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-02,14,4564.28
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-03,9,2934.18
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-04,16,5216.32
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-05,11,3586.22
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-06,11,3586.22
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-07,18,5868.36
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-08,6,1956.12
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-09,12,3912.24
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-10,16,5216.32
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-11,12,3912.24
+CR00011,Entrepreneurship 101,Business,Paid,Intermediate,2025-12,12,3912.24
+CR00012,Business Strategy,Business,Paid,Advanced,2025-01,20,9758.4
+CR00012,Business Strategy,Business,Paid,Advanced,2025-02,10,4879.2
+CR00012,Business Strategy,Business,Paid,Advanced,2025-03,21,10246.32
+CR00012,Business Strategy,Business,Paid,Advanced,2025-04,15,7318.8
+CR00012,Business Strategy,Business,Paid,Advanced,2025-05,6,2927.52
+CR00012,Business Strategy,Business,Paid,Advanced,2025-06,14,6830.88
+CR00012,Business Strategy,Business,Paid,Advanced,2025-07,18,8782.56
+CR00012,Business Strategy,Business,Paid,Advanced,2025-08,11,5367.12
+CR00012,Business Strategy,Business,Paid,Advanced,2025-09,15,7318.8
+CR00012,Business Strategy,Business,Paid,Advanced,2025-10,20,9758.4
+CR00012,Business Strategy,Business,Paid,Advanced,2025-11,11,5367.12
+CR00012,Business Strategy,Business,Paid,Advanced,2025-12,12,5855.04
+CR00013,Finance for Startups,Business,Free,Advanced,2025-01,20,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-02,12,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-03,23,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-04,18,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-05,10,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-06,13,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-07,14,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-08,12,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-09,9,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-10,10,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-11,14,0.0
+CR00013,Finance for Startups,Business,Free,Advanced,2025-12,15,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-01,15,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-02,14,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-03,17,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-04,12,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-05,14,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-06,15,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-07,8,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-08,14,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-09,18,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-10,16,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-11,21,0.0
+CR00014,Sales Mastery,Business,Free,Advanced,2025-12,7,0.0
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-01,13,3705.65
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-02,11,3135.55
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-03,11,3135.55
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-04,16,4560.8
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-05,14,3990.7000000000003
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-06,19,5415.95
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-07,13,3705.65
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-08,10,2850.5
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-09,18,5130.900000000001
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-10,13,3705.65
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-11,13,3705.65
+CR00015,Leadership Essentials,Business,Paid,Beginner,2025-12,17,4845.85
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-01,13,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-02,15,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-03,9,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-04,9,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-05,7,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-06,11,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-07,15,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-08,16,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-09,14,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-10,15,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-11,21,0.0
+CR00016,Digital Marketing,Marketing,Free,Intermediate,2025-12,8,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-01,15,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-02,17,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-03,11,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-04,11,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-05,7,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-06,16,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-07,8,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-08,18,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-09,18,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-10,10,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-11,14,0.0
+CR00017,SEO Mastery,Marketing,Free,Advanced,2025-12,13,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-01,12,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-02,8,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-03,12,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-04,17,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-05,15,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-06,17,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-07,13,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-08,16,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-09,13,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-10,15,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-11,14,0.0
+CR00018,Social Media Marketing,Marketing,Free,Advanced,2025-12,11,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-01,15,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-02,9,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-03,15,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-04,13,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-05,20,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-06,20,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-07,15,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-08,12,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-09,14,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-10,13,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-11,16,0.0
+CR00019,Content Marketing,Marketing,Free,Advanced,2025-12,15,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-01,13,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-02,10,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-03,13,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-04,8,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-05,11,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-06,20,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-07,9,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-08,14,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-09,15,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-10,13,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-11,16,0.0
+CR00020,Email Marketing,Marketing,Free,Intermediate,2025-12,13,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-01,17,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-02,8,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-03,18,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-04,17,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-05,18,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-06,9,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-07,23,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-08,18,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-09,19,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-10,12,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-11,17,0.0
+CR00021,Data Analysis with Python,Data Science,Free,Intermediate,2025-12,20,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-01,19,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-02,17,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-03,18,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-04,11,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-05,13,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-06,14,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-07,11,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-08,15,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-09,18,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-10,15,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-11,12,0.0
+CR00022,Data Visualization,Data Science,Free,Beginner,2025-12,14,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-01,15,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-02,18,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-03,15,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-04,18,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-05,16,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-06,17,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-07,22,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-08,11,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-09,11,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-10,12,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-11,13,0.0
+CR00023,Machine Learning Fundamentals,Data Science,Free,Intermediate,2025-12,17,0.0
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-01,9,1059.1200000000001
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-02,10,1176.8000000000002
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-03,12,1412.16
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-04,11,1294.48
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-05,14,1647.52
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-06,24,2824.32
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-07,16,1882.88
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-08,8,941.44
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-09,17,2000.5600000000002
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-10,13,1529.8400000000001
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-11,18,2118.2400000000002
+CR00024,Big Data Analytics,Data Science,Paid,Advanced,2025-12,14,1647.52
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-01,15,4493.55
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-02,16,4793.12
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-03,19,5691.83
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-04,23,6890.11
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-05,24,7189.68
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-06,9,2696.13
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-07,10,2995.7
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-08,15,4493.55
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-09,20,5991.4
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-10,12,3594.84
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-11,13,3894.41
+CR00025,Statistical Analysis,Data Science,Paid,Beginner,2025-12,16,4793.12
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-01,14,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-02,16,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-03,11,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-04,14,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-05,16,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-06,15,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-07,15,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-08,18,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-09,20,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-10,12,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-11,11,0.0
+CR00026,Intro to Machine Learning,Machine Learning,Free,Intermediate,2025-12,10,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-01,13,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-02,12,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-03,8,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-04,10,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-05,16,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-06,13,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-07,14,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-08,18,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-09,10,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-10,10,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-11,18,0.0
+CR00027,Neural Networks,Machine Learning,Free,Advanced,2025-12,10,0.0
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-01,17,13.26
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-02,10,7.800000000000001
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-03,20,15.600000000000001
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-04,16,12.48
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-05,15,11.700000000000001
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-06,16,12.48
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-07,16,12.48
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-08,15,11.700000000000001
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-09,16,12.48
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-10,10,7.800000000000001
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-11,9,7.0200000000000005
+CR00028,Deep Learning,Machine Learning,Paid,Advanced,2025-12,11,8.58
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-01,14,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-02,9,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-03,11,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-04,15,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-05,15,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-06,16,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-07,9,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-08,13,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-09,21,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-10,14,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-11,8,0.0
+CR00029,Natural Language Processing,Machine Learning,Free,Beginner,2025-12,10,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-01,12,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-02,9,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-03,12,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-04,13,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-05,12,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-06,15,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-07,10,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-08,16,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-09,20,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-10,12,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-11,14,0.0
+CR00030,Reinforcement Learning,Machine Learning,Free,Intermediate,2025-12,24,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-01,10,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-02,12,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-03,9,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-04,10,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-05,13,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-06,17,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-07,18,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-08,14,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-09,15,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-10,17,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-11,13,0.0
+CR00031,Network Security,Cybersecurity,Free,Intermediate,2025-12,12,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-01,12,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-02,10,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-03,13,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-04,19,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-05,11,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-06,15,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-07,15,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-08,15,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-09,10,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-10,16,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-11,12,0.0
+CR00032,Ethical Hacking,Cybersecurity,Free,Advanced,2025-12,15,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-01,12,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-02,17,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-03,12,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-04,17,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-05,17,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-06,16,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-07,14,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-08,17,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-09,13,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-10,7,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-11,14,0.0
+CR00033,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,2025-12,11,0.0
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-01,12,4731.12
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-02,10,3942.6
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-03,9,3548.34
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-04,13,5125.38
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-05,10,3942.6
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-06,15,5913.9
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-07,9,3548.34
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-08,16,6308.16
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-09,15,5913.9
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-10,5,1971.3
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-11,21,8279.46
+CR00034,Data Encryption,Cybersecurity,Paid,Intermediate,2025-12,15,5913.9
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-01,13,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-02,12,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-03,19,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-04,10,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-05,16,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-06,12,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-07,16,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-08,18,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-09,20,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-10,15,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-11,14,0.0
+CR00035,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,2025-12,14,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-01,15,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-02,16,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-03,16,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-04,15,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-05,19,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-06,8,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-07,13,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-08,16,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-09,12,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-10,15,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-11,16,0.0
+CR00036,Agile Project Management,Project Management,Free,Beginner,2025-12,16,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-01,15,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-02,19,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-03,9,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-04,15,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-05,13,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-06,15,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-07,13,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-08,12,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-09,12,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-10,11,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-11,12,0.0
+CR00037,Scrum Essentials,Project Management,Free,Intermediate,2025-12,7,0.0
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-01,15,5139.150000000001
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-02,7,2398.27
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-03,12,4111.32
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-04,19,6509.59
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-05,13,4453.93
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-06,18,6166.9800000000005
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-07,8,2740.88
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-08,10,3426.1000000000004
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-09,16,5481.76
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-10,8,2740.88
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-11,17,5824.37
+CR00038,Risk Management,Project Management,Paid,Intermediate,2025-12,15,5139.150000000001
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-01,7,2426.97
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-02,11,3813.81
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-03,17,5894.07
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-04,12,4160.5199999999995
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-05,14,4853.94
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-06,9,3120.39
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-07,14,4853.94
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-08,22,7627.62
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-09,18,6240.78
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-10,16,5547.36
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-11,14,4853.94
+CR00039,Project Planning,Project Management,Paid,Advanced,2025-12,13,4507.23
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-01,17,5575.83
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-02,10,3279.9
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-03,20,6559.8
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-04,11,3607.8900000000003
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-05,14,4591.860000000001
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-06,16,5247.84
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-07,15,4919.85
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-08,14,4591.860000000001
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-09,9,2951.91
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-10,15,4919.85
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-11,18,5903.82
+CR00040,Leadership in Projects,Project Management,Paid,Beginner,2025-12,15,4919.85
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-01,14,754.04
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-02,9,484.74
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-03,11,592.46
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-04,14,754.04
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-05,17,915.62
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-06,19,1023.34
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-07,14,754.04
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-08,14,754.04
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-09,10,538.6
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-10,19,1023.34
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-11,15,807.9
+CR00041,Financial Accounting,Finance,Paid,Beginner,2025-12,10,538.6
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-01,15,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-02,18,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-03,11,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-04,17,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-05,18,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-06,9,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-07,20,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-08,20,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-09,18,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-10,10,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-11,11,0.0
+CR00042,Investment Strategies,Finance,Free,Intermediate,2025-12,16,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-01,22,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-02,12,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-03,11,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-04,13,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-05,17,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-06,13,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-07,13,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-08,12,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-09,16,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-10,19,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-11,14,0.0
+CR00043,Corporate Finance,Finance,Free,Beginner,2025-12,20,0.0
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-01,10,1190.4
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-02,13,1547.52
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-03,14,1666.5600000000002
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-04,8,952.32
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-05,9,1071.3600000000001
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-06,22,2618.88
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-07,17,2023.68
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-08,18,2142.7200000000003
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-09,15,1785.6000000000001
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-10,9,1071.3600000000001
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-11,13,1547.52
+CR00044,Personal Finance,Finance,Paid,Intermediate,2025-12,13,1547.52
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-01,14,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-02,13,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-03,16,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-04,18,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-05,9,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-06,16,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-07,18,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-08,12,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-09,15,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-10,15,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-11,14,0.0
+CR00045,Financial Modeling,Finance,Free,Advanced,2025-12,12,0.0
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-01,12,2977.2
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-02,17,4217.7
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-03,13,3225.2999999999997
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-04,14,3473.4
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-05,14,3473.4
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-06,11,2729.1
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-07,8,1984.8
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-08,12,2977.2
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-09,9,2232.9
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-10,10,2481.0
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-11,14,3473.4
+CR00046,AI for Beginners,Artificial Intelligence,Paid,Beginner,2025-12,6,1488.6
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-01,18,1612.6200000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-02,15,1343.8500000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-03,17,1523.03
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-04,9,806.3100000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-05,13,1164.67
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-06,14,1254.26
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-07,16,1433.44
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-08,10,895.9000000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-09,10,895.9000000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-10,13,1164.67
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-11,18,1612.6200000000001
+CR00047,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,2025-12,13,1164.67
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-01,13,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-02,19,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-03,19,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-04,13,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-05,16,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-06,15,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-07,14,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-08,22,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-09,12,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-10,8,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-11,13,0.0
+CR00048,AI Ethics,Artificial Intelligence,Free,Beginner,2025-12,22,0.0
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-01,22,9141.22
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-02,11,4570.61
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-03,12,4986.12
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-04,10,4155.1
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-05,10,4155.1
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-06,13,5401.63
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-07,15,6232.65
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-08,11,4570.61
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-09,11,4570.61
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-10,15,6232.65
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-11,17,7063.67
+CR00049,Deep Learning,Artificial Intelligence,Paid,Intermediate,2025-12,16,6648.16
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-01,15,7363.5
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-02,19,9327.1
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-03,23,11290.699999999999
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-04,15,7363.5
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-05,10,4909.0
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-06,16,7854.4
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-07,13,6381.7
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-08,8,3927.2
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-09,12,5890.799999999999
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-10,13,6381.7
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-11,17,8345.3
+CR00050,Computer Vision,Artificial Intelligence,Paid,Beginner,2025-12,13,6381.7
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-01,10,378.9
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-02,15,568.35
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-03,24,909.36
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-04,11,416.79
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-05,15,568.35
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-06,13,492.57
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-07,14,530.46
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-08,14,530.46
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-09,13,492.57
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-10,11,416.79
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-11,15,568.35
+CR00051,HTML & CSS,Web Development,Paid,Advanced,2025-12,16,606.24
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-01,17,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-02,14,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-03,13,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-04,16,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-05,15,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-06,13,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-07,11,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-08,14,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-09,12,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-10,8,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-11,11,0.0
+CR00052,JavaScript Mastery,Web Development,Free,Beginner,2025-12,10,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-01,14,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-02,13,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-03,19,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-04,10,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-05,13,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-06,12,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-07,12,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-08,16,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-09,14,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-10,14,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-11,12,0.0
+CR00053,React for Beginners,Web Development,Free,Advanced,2025-12,14,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-01,14,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-02,11,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-03,13,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-04,16,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-05,14,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-06,14,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-07,12,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-08,18,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-09,17,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-10,16,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-11,16,0.0
+CR00054,Backend Development with Node.js,Web Development,Free,Beginner,2025-12,17,0.0
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-01,14,802.48
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-02,10,573.2
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-03,15,859.8
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-04,14,802.48
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-05,15,859.8
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-06,22,1261.04
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-07,10,573.2
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-08,14,802.48
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-09,18,1031.76
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-10,13,745.16
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-11,13,745.16
+CR00055,Full-Stack Web Development,Web Development,Paid,Advanced,2025-12,20,1146.4
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-01,14,2973.46
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-02,8,1699.12
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-03,16,3398.24
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-04,12,2548.68
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-05,13,2761.0699999999997
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-06,19,4035.41
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-07,14,2973.46
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-08,7,1486.73
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-09,12,2548.68
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-10,11,2336.29
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-11,15,3185.85
+CR00056,Google Ads Mastery,Digital Marketing,Paid,Advanced,2025-12,7,1486.73
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-01,16,2837.44
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-02,9,1596.06
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-03,8,1418.72
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-04,14,2482.76
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-05,14,2482.76
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-06,18,3192.12
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-07,13,2305.42
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-08,12,2128.08
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-09,14,2482.76
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-10,4,709.36
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-11,12,2128.08
+CR00057,SEO for E-commerce,Digital Marketing,Paid,Advanced,2025-12,6,1064.04
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-01,15,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-02,15,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-03,16,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-04,19,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-05,12,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-06,17,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-07,10,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-08,19,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-09,17,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-10,18,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-11,23,0.0
+CR00058,Social Media Strategy,Digital Marketing,Free,Beginner,2025-12,13,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-01,14,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-02,17,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-03,25,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-04,12,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-05,12,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-06,11,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-07,9,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-08,19,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-09,13,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-10,4,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-11,13,0.0
+CR00059,Affiliate Marketing,Digital Marketing,Free,Intermediate,2025-12,12,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-01,6,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-02,20,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-03,13,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-04,11,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-05,11,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-06,19,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-07,11,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-08,13,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-09,13,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-10,15,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-11,12,0.0
+CR00060,Content Creation,Digital Marketing,Free,Beginner,2025-12,21,0.0
