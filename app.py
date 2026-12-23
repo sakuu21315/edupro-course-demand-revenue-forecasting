@@ -5,7 +5,7 @@ import streamlit as st
 
 
 # Find the project folders relative to this app.py file
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(__file__).resolve().parent
 DATA = PROJECT
 
 st.set_page_config(
