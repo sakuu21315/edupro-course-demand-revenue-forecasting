@@ -6,7 +6,7 @@ import streamlit as st
 
 # Find the project folders relative to this app.py file
 PROJECT = Path(__file__).resolve().parents[1]
-DATA = PROJECT / "data" / "processed"
+DATA = PROJECT
 
 st.set_page_config(
     page_title="EduPro Forecast Dashboard",
